@@ -14,3 +14,4 @@ https://barionleg.github.io/colorbrewer/export/colorbrewer.json
 
 https://barionleg.github.io/colorbrewer/export/colorbrewer.css
 
+https://barionleg.github.io/colorbrewer/learnmore/number.html
