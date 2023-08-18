@@ -17,3 +17,5 @@ https://barionleg.github.io/colorbrewerY/export/colorbrewer.css
 https://barionleg.github.io/colorbrewerY/learnmore/number.html
 
 [more links](https://github.com/search?q=repo%3Aaxismaps%2Fcolorbrewer++language%3AHTML&type=code)
+
+[ext ARchiverad](https://web.archive.org/web/20210211022843/http://www.personal.psu.edu/faculty/c/a/cab38/Brewer_pubs.html)
