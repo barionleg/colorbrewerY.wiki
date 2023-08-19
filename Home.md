@@ -6,6 +6,8 @@ https://barionleg.github.io/colorbrewerY/learnmore/schemes_full.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/downloads.html
 
+https://barionleg.github.io/colorbrewerY/learnmore/howtouse.html
+
 https://barionleg.github.io/colorbrewerY/flash/history/historyFrame.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/usability.html
