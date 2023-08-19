@@ -4,6 +4,8 @@ https://barionleg.github.io/colorbrewerY/Clock/index.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/credits.html
 
+https://barionleg.github.io/colorbrewerY/learnmore/schemes.html
+
 https://barionleg.github.io/colorbrewerY/learnmore/schemes_full.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/downloads.html
