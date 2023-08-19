@@ -1,1 +1,1 @@
-![image](https://github.com/barionleg/colorbrewerY/assets/102619282/c8d4d1ec-c65d-4cea-898f-a708afbe961f)
+![froide_110](https://github.com/barionleg/colorbrewerY/assets/102619282/15c012bd-63dc-4659-8abe-3d9500879555)
