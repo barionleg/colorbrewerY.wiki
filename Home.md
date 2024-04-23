@@ -1,4 +1,12 @@
-Welcome to the colorbrewer wiki!
+[Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
+
+https://barionleg.github.io/colorbrewerY/
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/ae559589-3931-4254-8fff-63f30d1cf35f)
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/a52496a9-4c1f-4496-9c5f-b5216c4fca5d)
+
+
 
 https://barionleg.github.io/colorbrewerY/1882/index.html
 
