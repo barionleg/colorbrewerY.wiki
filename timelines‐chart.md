@@ -1,4 +1,7 @@
-Welcome to the timelines-chart wiki!
+[Welcome to the timelines-chart wiki!
+](https://github.com/aibolem/timelines-chart/)
+
+3d axix custom time line good for:
 
 https://aibolem.github.io/timelines-chart/example/categorical/index.html
 
