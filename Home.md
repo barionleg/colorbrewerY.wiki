@@ -43,6 +43,8 @@ https://barionleg.github.io/colorbrewerY/learnmore/usability.html
 
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.js
 
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/69c4ecb3-29d8-40d5-8f52-bb86fc26ca9f)
+
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.json
 
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.css
@@ -101,3 +103,13 @@ Munsell_1943_color_solid_cylindrical_coordinates
 [more links](https://github.com/search?q=repo%3Aaxismaps%2Fcolorbrewer++language%3AHTML&type=code)
 
 [ext ARchiverad](https://web.archive.org/web/20210211022843/http://www.personal.psu.edu/faculty/c/a/cab38/Brewer_pubs.html)
+
+https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome_uR.pdf
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b5879738-9c02-44e7-ad28-a8321b737311)
+
+Ёn_gli_sch version b.IRLANd
+
+https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome.pdf
+
+
