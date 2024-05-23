@@ -89,6 +89,14 @@ Munsell_1943_color_solid_cylindrical_coordinates
 
 Это изображение демонстрирует принцип субтрактивного смешения цветов и не предназначено для демонстрации цветового пространства CMYK. Оригинал Майка Хорвата.
 
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b862f6d9-05c6-4d70-98d1-8211c9357d29)
+
+Игнац Шиффермюллер, Versuch eines Farbensystems (Вена, 1772 г.), фото I.
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/0e495892-4a04-4cfb-997b-7a140f3bfaa0)
+
+Георг Кристоф Лихтенберг. Геттинген, 1775 г., пластина III.
+
 
 [more links](https://github.com/search?q=repo%3Aaxismaps%2Fcolorbrewer++language%3AHTML&type=code)
 
