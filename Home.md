@@ -35,11 +35,17 @@ https://barionleg.github.io/colorbrewerY/learnmore/schemes_full.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/downloads.html
 
+see .js .json & .css colorbrevers
+
 https://barionleg.github.io/colorbrewerY/learnmore/howtouse.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/71e0b727-a9e6-4f57-b468-b3d5f8a19d36)
 
 https://barionleg.github.io/colorbrewerY/flash/history/historyFrame.html
 
 https://barionleg.github.io/colorbrewerY/learnmore/usability.html
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/ce1298a9-2842-404f-bc14-802b006ca18b)
 
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.js
 
@@ -47,7 +53,12 @@ https://barionleg.github.io/colorbrewerY/export/colorbrewer.js
 
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.json
 
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/d161c2cc-d92d-483e-a778-0f8e838bab36)
+
 https://barionleg.github.io/colorbrewerY/export/colorbrewer.css
+
+![image](https://github.com/barionleg/colorbrewerY/assets/102619282/2ddaeb03-6ef0-4d28-9d2e-2ef5f2c0a68d)
+
 
 Выбор количества классов данных является важной частью дизайна карты. Увеличение количества классов данных приведет к созданию более «информационно насыщенной» карты за счет уменьшения объема обобщения данных. Однако слишком большое количество классов данных может перегрузить читателя карты информацией и отвлечь его от наблюдения общих тенденций в распределении. Кроме того, большое количество классов может поставить под угрозу читаемость карты: большее количество классов требует большего количества цветов, которые становится все труднее отличить друг от друга.
 
