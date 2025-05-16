@@ -70,7 +70,7 @@ https://en.wikipedia.org/wiki/Color_theory
 
 https://upload.wikimedia.org/wikipedia/commons/7/7c/GoetheFarbkreis.jpg
 
-Цветовой круг [Гете из его ](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe)[«Теории цвета» 1810 года.](https://en.wikipedia.org/wiki/Theory_of_Colours)
+Цветовой круг [Гёте из его ](https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe)[«Теории цвета» 1810 года.](https://en.wikipedia.org/wiki/Theory_of_Colours)
 
 ![image](https://github.com/barionleg/colorbrewerY/assets/102619282/079d4294-01f8-4679-916e-acb21c2b1879)
 
