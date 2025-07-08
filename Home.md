@@ -136,3 +136,10 @@ https://barionleg.github.io/colorbrewerY/map/index.html
 
 
 
+https://www.rapidtables.com/convert/color/hsl-to-rgb.html
+
+![image](https://github.com/user-attachments/assets/76a6b80b-d060-42a1-8961-60d5d135532f)
+
+https://www.rapidtables.com/convert/color/rgb-to-hsl.html
+
+![image](https://github.com/user-attachments/assets/f5b12d57-b77c-4e40-9506-5a07c2671d21)
