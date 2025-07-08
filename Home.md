@@ -129,3 +129,10 @@ https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome_uR.pdf
 https://barionleg.github.io/colorbrewerY/learnmore/ColorScHome.pdf
 
 
+https://barionleg.github.io/colorbrewerY/map/index.html
+
+![image](https://github.com/user-attachments/assets/e0d0239c-6626-4aa9-8513-c470278b3123)
+![image](https://github.com/user-attachments/assets/d15f2108-9a94-49fc-8a25-ee44e2dfd2ca)
+
+
+
