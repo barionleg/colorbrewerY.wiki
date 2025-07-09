@@ -143,3 +143,11 @@ https://www.rapidtables.com/convert/color/hsl-to-rgb.html
 https://www.rapidtables.com/convert/color/rgb-to-hsl.html
 
 ![image](https://github.com/user-attachments/assets/f5b12d57-b77c-4e40-9506-5a07c2671d21)
+
+https://github.com/barionleg/js-df/wiki
+
+JavaScriptDateFormat
+
+
+Basic example: ``new Date().format('m-d-Y h:i:s');`` will return something like: ``07-06-2016 06:38:34``
+
