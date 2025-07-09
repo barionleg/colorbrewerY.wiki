@@ -1,6 +1,9 @@
 # [clock](https://github.com/barionleg/colorbrewerY/wiki/clock)
 
-# ![image](https://github.com/user-attachments/assets/d18e58e2-6ec0-4219-8ada-4ad8eba62447)
+ ![image](https://github.com/user-attachments/assets/d18e58e2-6ec0-4219-8ada-4ad8eba62447)
+
+[![image](https://github.com/user-attachments/assets/8d5155aa-7119-4484-831d-ad4d6e94f25b)
+](https://www.iemoji.com/view/emoji/574/animals-nature/first-quarter-moon)
 
 # ☪☾✩☽🌙🌚🌕
 
@@ -108,4 +111,24 @@ m = L - C/2
 (R,G,B) = ((R'+m)×255, (G'+m)×255,(B'+m)×255)
 
 ![image](https://github.com/user-attachments/assets/81c63084-3fe8-49b5-8b71-079fb8654f8b)
+
+https://barionleg.github.io/colorbrewerY/Clock/glance_color.pdf
+
+![image](https://github.com/user-attachments/assets/ba765df1-b811-418d-91fb-d00512433fa9)
+
+
+https://stackoverflow.com/questions/8619879/javascript-calculate-the-day-of-the-year-1-366
+
+
+
+
+https://stackoverflow.com/questions/70611686/how-do-i-apply-a-lineargradient-to-an-svg-use-element-that-respects-gradientun
+
+https://codepen.io/barionleg/pen/wBKvaPx
+
+https://codepen.io/barionleg/full/wBKvaPx
+
+https://github.com/barionleg/baegaistview/wiki/A_gallery
+
+![image](https://github.com/user-attachments/assets/27627ca4-c4df-4ddd-9a6f-21c57f9900de)
 
