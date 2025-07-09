@@ -40,4 +40,16 @@ Transmission.of.the.ocular.media_sunbeds_co240n_eЙ
 
 ![image](https://github.com/user-attachments/assets/57b51c51-2166-4289-9a16-dc5c590ed837)
 
+https://github.com/aibolem/iro.js/blob/master/dist/iro.js
+
+```
+  var HEX_START = '^(?:#?|0x?)';
+  var HEX_INT_SINGLE = '([0-9a-fA-F]{1})';
+  var HEX_INT_DOUBLE = '([0-9a-fA-F]{2})';
+  var REGEX_HEX_3 = new RegExp(HEX_START + HEX_INT_SINGLE + HEX_INT_SINGLE + HEX_INT_SINGLE + '$');
+  var REGEX_HEX_4 = new RegExp(HEX_START + HEX_INT_SINGLE + HEX_INT_SINGLE + HEX_INT_SINGLE + HEX_INT_SINGLE + '$');
+  var REGEX_HEX_6 = new RegExp(HEX_START + HEX_INT_DOUBLE + HEX_INT_DOUBLE + HEX_INT_DOUBLE + '$');
+  var REGEX_HEX_8 = new RegExp(HEX_START + HEX_INT_DOUBLE + HEX_INT_DOUBLE + HEX_INT_DOUBLE + HEX_INT_DOUBLE + '$'); // Kelvin temperature bounds
+
+```
 
