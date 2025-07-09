@@ -53,3 +53,55 @@ https://github.com/aibolem/iro.js/blob/master/dist/iro.js
 
 ```
 
+
+https://www.rapidtables.com/convert/color/rgb-to-hsl.html
+
+RGB to HSL conversion formula
+The R,G,B values are divided by 255 to change the range from 0..255 to 0..1:
+
+R' = R/255
+
+G' = G/255
+
+B' = B/255
+
+Cmax = max(R', G', B')
+
+Cmin = min(R', G', B')
+
+Δ = Cmax - Cmin
+
+ 
+
+Hue calculation:
+
+![image](https://github.com/user-attachments/assets/64700d13-7b91-40d4-8969-053201cad201)
+
+Saturation calculation:
+
+![image](https://github.com/user-attachments/assets/d4430d12-2f19-45c0-83cb-f18297fdc820)
+
+Lightness calculation:
+
+L = (Cmax + Cmin) / 2
+
+![image](https://github.com/user-attachments/assets/29e875a0-43bc-4167-8da8-9604ae8a4439)
+
+
+https://www.rapidtables.com/convert/color/hsl-to-rgb.html
+
+HSL to RGB conversion formula
+When 0 ≤ H < 360, 0 ≤ S ≤ 1 and 0 ≤ L ≤ 1:
+
+C = (1 - |2L - 1|) × S
+
+X = C × (1 - |(H / 60°) mod 2 - 1|)
+
+m = L - C/2
+
+![image](https://github.com/user-attachments/assets/5ab8b934-f571-45bf-8f08-1fcefe3d9bfa)
+
+(R,G,B) = ((R'+m)×255, (G'+m)×255,(B'+m)×255)
+
+![image](https://github.com/user-attachments/assets/81c63084-3fe8-49b5-8b71-079fb8654f8b)
+
