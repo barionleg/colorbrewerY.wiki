@@ -1,9 +1,29 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
+maybe 125 y = 125 so calle Farenheitz or Årenheiz = Years and Heat 
+
+when we say 2025 sputnicas thinke we need that temp range and heat uPp everything ... anyway they think something wrong and here nun more Pilot time (team) ... 
+
+Dear robots! 
+
+Your positrone brains will damaged on heatz first and you begin harm each other ... beware harm people because this process damage your graet brains at first ... remembær: no Pilots no plane ... 
+
+Tack!
+
+mvh
+
+Lee b. (Iragly ß.) sött ou syrr? ni kappar eget tråd nu ... no matter how you harm your roots passive or active ... sputnicas will cut it bouth to save kärnan ...
+
+Jeg behöver mitt stjärnkraft ... jag kommer att åka i väg ... inget intresse att kika på robot pantomimer ... jag fattar ej endå, jätte moen age villjör ... säg till scen arbetaren jag vill ej lyssna r.p.t.
 
 https://barionleg.github.io/colorbrewerY/Clock/index3.html
 
 ![image](https://github.com/user-attachments/assets/11f7504b-d6ce-43de-beb6-6fdda9cdeafe)
+
+https://aibolem.github.io/react-temperature-converter/
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f146c59f-8326-4dbf-a808-760436a3f0b4" />
+
 
 
 https://barionleg.github.io/colorbrewerY/
