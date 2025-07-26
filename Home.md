@@ -1,5 +1,13 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
+https://barionleg.github.io/colorbrewerY/Clock/d3earcklock2.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e9ac67ba-e610-423d-9b83-cd93d2ee3889" />
+
+jag tyker efter ende av 364 dagar det 365 mte vill åretsdygn 126 kanske ... om det är Åhrenheitz till Reaumor då dagens hitzes range är 41.3333333 något så ... och ej jävla 2025 ... vilket passar ej till något known tempmättaren om det är ej "°BARS" gradbars eller något annat skit ...
+
+varför skodisar ej når det nivåer? tycker de kommer att repetera etwas moen age och "дела с канцом?" ... till och med dagens vaktbotar (sexvikarier i verklighet) har ej förmögan även att känna vad bli vid nästa året ... 
+
 maybe 125 y = 125 so calle Farenheitz or Årenheiz = Years and Heat 
 
 when we say 2025 sputnicas thinke we need that temp range and heat uPp everything ... anyway they think something wrong and here nun more Pilot time (team) ... 
