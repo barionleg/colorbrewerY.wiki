@@ -1,6 +1,6 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
-At 24-th lunar circle (мიʊнh moon)
+At 24-th lunar circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon)
 
 <html>
 <body>
@@ -20,6 +20,9 @@ A.D. 2025 July 24 | 03:41:24.0 | 2460880.653750
 A.D. 2025 July 27 | 03:41:24.0 | 2460883.653750
 -- | -- | --
 
+[℧]( https://en.wikipedia.org/wiki/Siemens_(unit)#Mho)
+
+h[ひ](https://en.wikipedia.org/wiki/ひ)RRucan ჰひრაგანი  
 
 <!--EndFragment-->
 </body>
