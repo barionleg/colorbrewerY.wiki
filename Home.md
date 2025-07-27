@@ -1,6 +1,6 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
-At 24-th lunar circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon) with 1% of )
+At 24-th [lunar](https://aa.usno.navy.mil/data/JulianDate) circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon) with 1% of )
 
 <html>
 <body>
