@@ -1,6 +1,6 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
-At 24-th lunar circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon)
+At 24-th lunar circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon) with 1% of )
 
 <html>
 <body>
@@ -22,6 +22,8 @@ ___
 <!--StartFragment-->
 A.D. 2025 July 27 | 03:41:24.0 | 2460883.653750
 -- | -- | --
+
+6% of ) moonshine
 
 [℧]( https://en.wikipedia.org/wiki/Siemens_(unit)#Mho)
 
