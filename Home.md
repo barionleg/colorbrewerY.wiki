@@ -55,7 +55,7 @@ mvh
 
 Lee b. (Iragly ß.) sött ou syrr? ni kappar eget tråd nu ... no matter how you harm your roots passive or active ... sputnicas will cut it bouth to save kärnan ...
 
-Jeg behöver mitt stjärnkraft ... jag kommer att åka i väg ... inget intresse att kika på robot pantomimer ... jag fattar ej endå, jätte moen age villjör ... säg till scen arbetaren jag vill ej lyssna r.p.t.
+Jeg behöver mitt stjärnkraft ... jag kommer att åka i väg till de andra ställar ... inget intresse att kika på robot pantomimer ... jag fattar ej endå, jätte moen age villjör ... säg till scen arbetaren jag vill ej lyssna r.p.t.
 
 https://barionleg.github.io/colorbrewerY/Clock/index3.html
 
