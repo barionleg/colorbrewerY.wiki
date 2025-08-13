@@ -37,6 +37,7 @@ https://barionleg.github.io/colorbrewerY/Clock/d3earcklock2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e9ac67ba-e610-423d-9b83-cd93d2ee3889" />
 
+
 jag tyker efter ende av 364 dagar det 365 mte vill åretsdygn 126 kanske ... om det är Åhrenheitz till Reaumor då dagens hitzes range är 41.3333333 något så ... och ej jävla 2025 ... vilket passar ej till något known tempmättaren om det är ej "°BARS" gradbars eller något annat skit ...
 
 varför skodisar ej når det nivåer? tycker de kommer att repetera etwas moen age och "дела с канцом?" ... till och med dagens vaktbotar (sexvikarier i verklighet) har ej förmögan även att känna vad bli vid nästa året ... 
