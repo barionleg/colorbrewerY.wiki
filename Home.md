@@ -1,5 +1,37 @@
 [Welcome to the colorbrewer wiki!](https://github.com/barionleg/colorbrewerY/wiki/)
 
+| Bæwœv! тЕмРиЦЦА heatzmap on the way!
+
+as I remembaer from ouRgen, ÅR or YeAR & temperatuReA are not solid values for each, but synthesis of a few like heatz, PressuReA, SPEEd, ÅSPECTrum and mm ... When we meater speed of db'ÆRÅPLÄNИ, we have to know exact even how many engines it have, compare its relative speed with earth movement, heatz on ground, heatz in air, wind, pressure and many more ... 
+
+I guess on the same way are our genes gebauert, in wich we move throught SPACE & gens wich are combinaхунი a several different maetares ...
+
+so I think to start somwhere and tadah .... Temph i CA or heavens SPEEDÅb
+
+https://barionleg.github.io/colorbrewerY/Clock/temphica.html
+
+<img width="967" height="248" alt="image" src="https://github.com/user-attachments/assets/75d6cd7d-554d-473a-b21b-1a68644bc4fe" />
+
+synthesis with heatzmap
+
+
+https://barionleg.github.io/colorbrewerY/Clock/heatzmap2.html
+
+<img width="754" height="524" alt="image" src="https://github.com/user-attachments/assets/dcd36c0e-d0f6-4c2b-b017-ed230d922c5a" />
+
+
+and we get https://barionleg.github.io/colorbrewerY/Clock/heatzemapica.html
+
+<img width="656" height="602" alt="image" src="https://github.com/user-attachments/assets/ba1e8e34-00a5-4877-806a-4550f1ef7b5b" />
+
+<img width="1013" height="271" alt="image" src="https://github.com/user-attachments/assets/919013d9-b550-4b93-b77d-84f2ac7397b0" />
+
+
+https://barionleg.github.io/colorbrewerY/Clock/heatzamp.html
+
+
+
+
 At 24-th [lunar](https://aa.usno.navy.mil/data/JulianDate) circle Mioni (мი[Ω](https://en.wikipedia.org/wiki/Omega)нh[℧](https://en.wikipedia.org/wiki/Upsilon) mიonʊ or simplyfied moon) with 1% of )
 
 <html>
