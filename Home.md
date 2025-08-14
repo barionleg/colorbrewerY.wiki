@@ -29,6 +29,7 @@ and we get https://barionleg.github.io/colorbrewerY/Clock/heatzemapica.html
 
 https://barionleg.github.io/colorbrewerY/Clock/heatzamp.html
 
+<img width="969" height="305" alt="image" src="https://github.com/user-attachments/assets/ab244525-fb2c-4864-8785-8ea9fb1a16e5" />
 
 
 
