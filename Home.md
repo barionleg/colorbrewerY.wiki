@@ -19,10 +19,15 @@ https://barionleg.github.io/colorbrewerY/Clock/heatzmap2.html
 
 <img width="754" height="524" alt="image" src="https://github.com/user-attachments/assets/dcd36c0e-d0f6-4c2b-b017-ed230d922c5a" />
 
+<img width="924" height="268" alt="image" src="https://github.com/user-attachments/assets/23d98d6f-179a-4576-a41f-720e42515436" />
+
+
 
 and we get https://barionleg.github.io/colorbrewerY/Clock/heatzemapica.html
 
 <img width="656" height="602" alt="image" src="https://github.com/user-attachments/assets/ba1e8e34-00a5-4877-806a-4550f1ef7b5b" />
+
+https://barionleg.github.io/colorbrewerY/Clock/heatzampI.html
 
 <img width="1013" height="271" alt="image" src="https://github.com/user-attachments/assets/919013d9-b550-4b93-b77d-84f2ac7397b0" />
 
