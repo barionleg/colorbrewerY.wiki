@@ -1,5 +1,10 @@
 [Welcome to the eo-vision wiki!](https://github.com/barionleg/eo-vision/wiki/Home/)
 
+need fixies
+online tool to better understand vision defects; with that tools and browser extention you will see world like people with cataracta & other Vis-deffects! 
+
+it is a very old verktyg not adopted to novadays computers, but I try to get it in order, with masses of other things I do ... Very PRAUd of My RooTS & STooR föräldrar och nannisar, mm 
+
 # Є̈OVISIOჼBVLGARIE
 
   ### Є̈OChromatic & Ändra დავადე-ბი ა-სნეულებანი uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
