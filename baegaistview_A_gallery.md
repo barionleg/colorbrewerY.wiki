@@ -1,4 +1,7 @@
-[A_gallery](https://github.com/barionleg//wiki/A_gallery)
+[Welcome to the baegaistview wiki!](https://github.com/barionleg/baegaistview/wiki/Home)
+
+
+[A_gallery](https://github.com/barionleg/baegaistview/wiki/A_gallery)
 
 
 https://gist.github.com/barionleg/a3f19ca651f25a51811621abe2bd19fd
