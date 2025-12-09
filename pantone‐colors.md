@@ -42,6 +42,11 @@ Röd sidan är 255 pixels
 
 <img width="878" height="615" alt="image" src="https://github.com/user-attachments/assets/cb4398a9-dd81-4902-8b19-c05ab30267c7" />
 
+https://sv.wikipedia.org/wiki/CMYK
+
+<img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/a23e3f16-d628-4301-9c99-a5a85ac9a238" />
+
+
 ___
 ___
 
