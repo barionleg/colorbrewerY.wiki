@@ -1,4 +1,7 @@
-[Welcome to the pantone-colors wiki!](https://github.com/barionleg/pantone-colors/wiki/Home/)
+[Welcome to the pantone-colors & Saami flag wiki!](https://github.com/barionleg/pantone-colors/wiki/Home/)
+
+lokalt: E:\Users\B2\Pictures\Solar Audio\bAR_und_AiR_PreessuRE_bewegung_hastighetz\flaggandrapo
+
 
 
 https://barionleg.github.io/pantone-colors/
