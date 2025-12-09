@@ -5,6 +5,12 @@
 ![image](https://github.com/user-attachments/assets/20a7f07a-d5c6-4e81-bea9-a3c9ae169b3a)
 
 
+[tau-angles](https://raw.githubusercontent.com/barionleg/colorbrewerY/4982af2350ccea902c2d479c5b1c2f3e82e11f64/Clock/incirclick/tau-angles.svg) & [Degrees](https://en.wikipedia.org/wiki/Degree_(angle))
+
+https://raw.githubusercontent.com/barionleg/colorbrewerY/4982af2350ccea902c2d479c5b1c2f3e82e11f64/Clock/incirclick/tau.svg
+
+
+
  ![image](https://github.com/user-attachments/assets/d18e58e2-6ec0-4219-8ada-4ad8eba62447)
 
 [![image](https://github.com/user-attachments/assets/8d5155aa-7119-4484-831d-ad4d6e94f25b)
