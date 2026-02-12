@@ -210,7 +210,7 @@ Munsell_1943_color_solid_cylindrical_coordinates
 
 ![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b862f6d9-05c6-4d70-98d1-8211c9357d29)
 
-Bild relaterad till TEmPiCA_SAAmPi_Circless 
+Bild relaterad till [TEmPhiCA = enad Rymdhästighets (i CA), tid, mass, energi, pressuRe, för att bestämma korrekt och balanserad marschrüttight fart av det Boende och Vridande Planet (då Planterat av vår roots](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)_&_[SAAmPi_Circless ](https://github.com/barionleg/3.142857142857143/wiki)
 
 <img width="640" height="849" alt="TEmPiCA_SAAmPi_Circless" src="https://raw.githubusercontent.com/barionleg/colorbrewerY/refs/heads/master/Clock/wiki/TEmPiCA_SAAmPi_Circless.png" />
 
