@@ -210,6 +210,11 @@ Munsell_1943_color_solid_cylindrical_coordinates
 
 ![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b862f6d9-05c6-4d70-98d1-8211c9357d29)
 
+Bild relaterad till TEmPiCA_SAAmPi_Circless 
+
+<img width="640" height="849" alt="TEmPiCA_SAAmPi_Circless" src="https://github.com/user-attachments/assets/0886068f-bed1-4178-a710-e01777724aa6" />
+
+
 Игнац Шиффермюллер, Versuch eines Farbensystems (Вена, 1772 г.), фото I.
 
 ![image](https://github.com/barionleg/colorbrewerY/assets/102619282/0e495892-4a04-4cfb-997b-7a140f3bfaa0)
