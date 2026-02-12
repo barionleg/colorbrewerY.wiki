@@ -1,5 +1,7 @@
 [Welcome to the colorbrewer tempheraturic TemPhiCA](https://github.com/barionleg/colorbrewerY/wiki/)
 
+[TEmPhiCA = enad Rymdhästighets (i CA), tid, mass, energi, pressuRe, för att bestämma korrekt och balanserad marschrüttight fart av det Boende och Vridande Planet (då Planterat av vår roots)](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)_&_[SAAmPi_Circless ](https://github.com/barionleg/3.142857142857143/wiki)
+
 | Bæwœv! тЕмРиЦЦА heatzmap on the way!
 
 as I remembaer from ouRgen, ÅR or YeAR & temperatuReA are not solid values for each, but synthesis of a few like heatz, PressuReA, SPEEd, ÅSPECTrum and mm ... When we meater speed of db'ÆRÅPLÄNИ, we have to know exact even how many engines it have, compare its relative speed with earth movement, heatz on ground, heatz in air, wind, pressure and many more ... 
@@ -210,7 +212,7 @@ Munsell_1943_color_solid_cylindrical_coordinates
 
 ![image](https://github.com/barionleg/colorbrewerY/assets/102619282/b862f6d9-05c6-4d70-98d1-8211c9357d29)
 
-Bild relaterad till [TEmPhiCA = enad Rymdhästighets (i CA), tid, mass, energi, pressuRe, för att bestämma korrekt och balanserad marschrüttight fart av det Boende och Vridande Planet (då Planterat av vår roots](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)_&_[SAAmPi_Circless ](https://github.com/barionleg/3.142857142857143/wiki)
+Bild relaterad till [TEmPhiCA = enad Rymdhästighets (i CA), tid, mass, energi, pressuRe, för att bestämma korrekt och balanserad marschrüttight fart av det Boende och Vridande Planet (då Planterat av vår roots)](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)_&_[SAAmPi_Circless ](https://github.com/barionleg/3.142857142857143/wiki)
 
 <img width="640" height="849" alt="TEmPiCA_SAAmPi_Circless" src="https://raw.githubusercontent.com/barionleg/colorbrewerY/refs/heads/master/Clock/wiki/TEmPiCA_SAAmPi_Circless.png" />
 
