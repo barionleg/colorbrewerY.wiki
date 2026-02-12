@@ -212,7 +212,7 @@ Munsell_1943_color_solid_cylindrical_coordinates
 
 Bild relaterad till TEmPiCA_SAAmPi_Circless 
 
-<img width="640" height="849" alt="TEmPiCA_SAAmPi_Circless" src="https://github.com/user-attachments/assets/0886068f-bed1-4178-a710-e01777724aa6" />
+<img width="640" height="849" alt="TEmPiCA_SAAmPi_Circless" src="https://raw.githubusercontent.com/barionleg/colorbrewerY/refs/heads/master/Clock/wiki/TEmPiCA_SAAmPi_Circless.png" />
 
 
 Игнац Шиффермюллер, Versuch eines Farbensystems (Вена, 1772 г.), фото I.
