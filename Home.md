@@ -2,6 +2,18 @@
 
 | Bæwœv! тЕмРиЦЦА heatzmap on the way!
 
+icon in [wiki](https://github.com/barionleg/colorbrewerY/tree/master/Clock/wiki) map
+
+made by that [tips](https://www.youtube.com/watch?v=8VD4N2qVCDU)
+
+[indexed wiki](https://github-wiki-see.page/m/barionleg/colorbrewerY/wiki/TemPhiCA)
+
+.exe relaise packed to Webapp-win32-x64.rar
+
+download unpack & run TemPiCA.exe to ru jolly Watch TamPiCA
+
+https://github.com/barionleg/colorbrewerY/releases/tag/1.0
+
 as I remembaer from ouRgen, ÅR or YeAR & temperatuReA are not solid values for each, but synthesis of a few like heatz, PressuReA, SPEEd, ÅSPECTrum and mm ... When we meater speed of db'ÆRÅPLÄNИ, we have to know exact even how many engines it have, compare its relative speed with earth movement, heatz on ground, heatz in air, wind, pressure and many more ... 
 
 I guess on the same way are our genes gebauert, in wich we move throught SPACE & gens wich are combinaхунი a several different maetares ...
