@@ -15,7 +15,7 @@ https://barionleg.github.io/colorbrewerY/Clock/incirclick/index4.html
 
 https://barionleg.github.io/colorbrewerY/Clock/incirclick/index2.html
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/297af10c-5832-491c-a7a5-0c7045f7a96b" />
+<img width="520" height="280" alt="image" src="https://github.com/user-attachments/assets/297af10c-5832-491c-a7a5-0c7045f7a96b" />
 
 
 https://barionleg.github.io/colorbrewerY/Clock/incirclick/index6.html
